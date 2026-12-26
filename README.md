@@ -36,9 +36,9 @@ Earlier Android roles at **The Capitals, Domodi and Ceneo**. [Full career histor
 
 | Project | What it explores |
 |---|---|
-| [deweloperuch-mcp](https://github.com/MBratkowski/deweloperuch-mcp) | An unofficial MCP server and CLI for Polish new-build apartment prices: developers' asking prices with history, transaction prices from the Real Estate Price Register (RCN) and GUS/NBP statistics. Thirteen read-only tools behind a rate-limited client, published on [PyPI](https://pypi.org/project/deweloperuch-mcp/) and in the official MCP Registry, with a one-click Claude Desktop extension and a [website](https://mbratkowski.github.io/deweloperuch-mcp-site/) with a visual install guide. Python. |
+| [deweloperuch-mcp](https://github.com/MBratkowski/deweloperuch-mcp) | An unofficial MCP server and CLI for Polish new-build apartment prices: developers' asking prices with history, transaction prices from the Real Estate Price Register (RCN) and GUS/NBP statistics. Fourteen read-only tools behind a rate-limited client, published on [PyPI](https://pypi.org/project/deweloperuch-mcp/) and in the official MCP Registry, with a one-click Claude Desktop extension and a [website](https://mbratkowski.github.io/deweloperuch-mcp-site/) with a visual install guide. Python. |
 | [Plakat](https://github.com/MBratkowski/plakat) | A Chrome extension (Manifest V3) that redraws YouTube thumbnails and channel avatars as generative posters in five design traditions, from Swiss and Bauhaus to a '60s jazz sleeve. Every channel becomes a series and every video a variant of it. No build step, no external services. [Website](https://mbratkowski.github.io/plakat/). JavaScript. |
-| [Koleo MCP](https://github.com/MBratkowski/koleo-mcp) | A Python MCP server exposing Polish railway timetable tools to AI clients. |
+| [Koleo MCP](https://github.com/MBratkowski/koleo-mcp) | An unofficial Python MCP server that lets AI clients search Polish train connections, departures, routes and seat availability through Koleo. Fourteen tools. |
 
 These are personal projects and experiments. My professional experience is summarised above; the repositories show selected work I can share publicly.
 
